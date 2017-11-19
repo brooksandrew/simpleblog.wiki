@@ -1,6 +1,6 @@
 Loading multiple Leaflet maps is slow... exploring potential ways to make it more efficient and take load off browser.
 
-#### Embedding w iframe:
+#### Embedding iframe:
 
 ```
 <iframe src="https://cdn.rawgit.com/brooksandrew/50states/master/maps/state_avenues_all.html"></iframe>
